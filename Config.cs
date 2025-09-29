@@ -96,7 +96,6 @@ namespace PingoMeter
             SFXConnectionLost   = NONE_SFX;
             SFXTimeOut          = NONE_SFX;
             SFXResumed          = NONE_SFX;
-            RunOnStartup        = false;
         }
 
         public static void Load()
